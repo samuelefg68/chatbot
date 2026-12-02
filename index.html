@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HardwareX - Placas de Vídeo, Processadores e mais</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="#inicio" class="logo">Hardware<span>X</span></a>
+      <nav class="menu">
+        <a href="#produtos">Produtos</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button class="btn-carrinho" id="abrirCarrinho" aria-label="Abrir carrinho">
+        Carrinho <span id="contadorCarrinho">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container">
+        <p class="hero-tag">Black Friday Hardware</p>
+        <h1>Monte o PC dos seus <span>sonhos</span></h1>
+        <p class="hero-texto">Placas de vídeo, processadores, memórias e SSDs com os melhores preços e entrega para todo o Brasil.</p>
+        <a href="#produtos" class="btn btn-principal">Ver produtos</a>
+      </div>
+    </section>
+
+    <section class="container" id="produtos">
+      <h2 class="titulo-secao">Produtos</h2>
+      <div class="filtros" id="filtros">
+        <button class="filtro ativo" data-categoria="todos">Todos</button>
+        <button class="filtro" data-categoria="gpu">Placas de Vídeo</button>
+        <button class="filtro" data-categoria="cpu">Processadores</button>
+        <button class="filtro" data-categoria="ram">Memórias RAM</button>
+        <button class="filtro" data-categoria="ssd">SSDs</button>
+        <button class="filtro" data-categoria="placa-mae">Placas-mãe</button>
+      </div>
+      <div class="grade" id="grade"></div>
+    </section>
+
+    <section class="container" id="ofertas">
+      <div class="banner-oferta">
+        <div>
+          <h2>Frete grátis acima de R$ 2.000</h2>
+          <p>Em até 12x sem juros no cartão ou 10% de desconto no PIX.</p>
+        </div>
+        <a href="#produtos" class="btn btn-principal">Aproveitar</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="contato">
+    <div class="container">
+      <div class="chatbot-area">
+        <h2>Precisa de ajuda para escolher?</h2>
+        <p>Converse com nosso assistente e encontre a peça ideal.</p>
+        <a href="https://landbot.online/v3/H-3535141-0O0PLBY5UEI4H3VI/index.html" class="btn btn-chatbot" id="btnChatbot">Falar com o Chatbot</a>
+      </div>
+      <p class="copy">&copy; 2026 HardwareX. Todos os produtos e preços são fictícios.</p>
+    </div>
+  </footer>
+
+  <div class="fundo-carrinho" id="fundoCarrinho"></div>
+  <aside class="carrinho" id="carrinho" aria-label="Carrinho de compras">
+    <div class="carrinho-topo">
+      <h3>Seu carrinho</h3>
+      <button id="fecharCarrinho" aria-label="Fechar carrinho">&times;</button>
+    </div>
+    <div class="carrinho-itens" id="carrinhoItens"></div>
+    <div class="carrinho-rodape">
+      <div class="total"><span>Total</span><strong id="totalCarrinho">R$ 0,00</strong></div>
+      <button class="btn btn-principal btn-bloco" id="finalizar">Finalizar compra</button>
+    </div>
+  </aside>
+
+</body>
+</html>
